@@ -1,0 +1,4 @@
+codigo,solicitante,documento_identidad,tipo_tramite,descripcion,fecha_registro,fecha_limite,area_responsable,estado,urgencia
+MPY-2026-000001,Persona Ficticia 01,70000001,Licencia de funcionamiento,Solicitud de licencia para comercio,2026-11-20,2026-12-20,Licencias,Pendiente,Media
+MPY-2026-000002,Persona Ficticia 02,70000002,Certificado catastral,Solicitud de certificado de posesión,2026-11-25,2026-12-12,Catastro,En proceso,Alta
+MPY-2026-000003,Persona Ficticia 03,70000003,Pago de impuesto,Consulta tributaria,2026-11-15,2026-12-05,Tributos,Observado,Alta

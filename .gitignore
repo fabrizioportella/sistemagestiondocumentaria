@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.db
+data/*.sqlite*
+evidencias/*.png
+evidencias/*.jpg
+evidencias/*.jpeg
+.env
+*.pem
+uploads/
+!evidencias/.gitkeep
